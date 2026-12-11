@@ -153,6 +153,7 @@ binaries. Firmware files, generated builds, and local camera records stay ignore
 | [`bfplus_loader.py`](bfplus_loader.py) | Verified, bounded RAM loading |
 | [`bfplus_ptp.py`](bfplus_ptp.py) | Shared USB transport, locking, and write cooldowns |
 | [`bfplus_camera_files.py`](bfplus_camera_files.py) | Read-only JPEG/DNG download and metadata inspection |
+| [`research/open_gate/`](research/open_gate/) | Offline 6K open-gate mode planner, not a camera feature |
 | [`tests/`](tests/) | Host, emulation, menu, and crop checks |
 
 The earlier Python command and import names remain compatibility aliases.
@@ -164,6 +165,7 @@ be used by both names.
 - [BF+ feature and installation guide](docs/TOUCH-FOCUS.md)
 - [MF Subject Detection](docs/MF-SUBJECT-DETECTION.md)
 - [Extra Aspect Ratios](docs/ASPECT-RATIOS.md)
+- [6K open-gate offline prototype](docs/OPEN-GATE.md)
 - [Segmented RAM loader](docs/SEGMENTED-LOADER.md)
 - [USB/MTP and root-shell tools](docs/ROOT-SHELL.md)
 - [Custom firmware research](docs/CUSTOM-FIRMWARE.md) — boot integration remains unimplemented.
